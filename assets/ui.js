@@ -106,7 +106,7 @@ function renderNav() {
     const items = g.items.filter(it => canView(it[0]));
     return items.length ? `<div class="nav-group">${g.group}</div>` + items.map(([k, label, ic]) => {
       const b = navBadge(k);
-      return `<a href="#${k}" class="${k === current ? 'active' : ''}" title="${label}">${icon(ic, 18)}<span>${label}</span>${b ? `<em class="badge">${b}</em>` : ''}</a>`;
+      return `<a href="#${k}" class="${k === current ? 'active' : ''}" title="${label}"><span class="nav-ic">${icon(ic, 16)}</span><span class="nav-l">${label}</span>${b ? `<em class="badge">${b}</em>` : ''}</a>`;
     }).join('') : '';
   }).join('');
 }

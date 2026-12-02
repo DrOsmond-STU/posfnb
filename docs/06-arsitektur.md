@@ -15,7 +15,7 @@
 | Basis data | **MySQL 8 / MariaDB ≥ 10.6** (InnoDB, utf8mb4) | Tersedia di hosting; mendukung transaksi & kunci baris |
 | Autentikasi | Laravel **Sanctum** (sesi cookie untuk SPA, token untuk perangkat KDS/printer) | Sederhana, aman, tanpa token panjang di peramban |
 | Frontend | **Vue 3 + Vite + Pinia**, sebagai SPA dan **PWA** | Mode luring kasir (service worker + IndexedDB); komponen purwarupa mudah dipindahkan |
-| Desain | Token CSS KG SafeGuard dari `assets/style.css` purwarupa | Konsisten dengan aplikasi Semesta lain |
+| Desain | Token CSS tema Soft UI Dashboard dari `assets/style.css` purwarupa | Satu sumber token untuk semua layar |
 | Real-time dapur | *Polling* 3 detik dengan `ETag`/`since` (v1.0); opsional Pusher/Ably (v1.1) | Shared hosting tidak mendukung WebSocket jangka panjang |
 | Antrean & jadwal | Laravel queue driver `database` + cron cPanel `schedule:run` tiap menit | Tanpa Redis |
 | Pembayaran QRIS | Midtrans atau Xendit (QRIS dinamis + webhook) | Konfirmasi lunas otomatis |

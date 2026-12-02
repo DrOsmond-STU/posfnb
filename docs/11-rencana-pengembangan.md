@@ -9,7 +9,7 @@
 | Backend | 100% | Modul pembelian, persediaan, laporan, integrasi QRIS |
 | Frontend | 100% | SPA Vue, PWA luring, cetak struk, porting komponen purwarupa |
 | QA | 50% | Kasus uji dari KP & contoh 05, E2E Playwright, UAT |
-| Desainer UI | 20% | Layar baru (shift, tutup hari), review konsistensi token KG |
+| Desainer UI | 20% | Layar baru (shift, tutup hari), review konsistensi token Soft UI |
 | Akuntan (penasihat) | Sesuai kebutuhan | Validasi jurnal & laporan di Sprint 6 |
 
 ## 11.2 Fase & sprint (2 minggu per sprint)

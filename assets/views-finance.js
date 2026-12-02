@@ -468,8 +468,8 @@ ACT['clear-do'] = () => {
 };
 
 /* =========================== HERO PER HALAMAN ===========================
-   Judul besar bergradasi di atas setiap halaman, mengikuti pola KG SafeGuard:
-   eyebrow grup modul, judul, deskripsi, dan satu angka utama di kanan. */
+   Header di atas setiap halaman, mengikuti pola navbar Soft UI Dashboard:
+   breadcrumb grup modul, judul, deskripsi, dan satu angka utama di kanan. */
 VIEWS.kasir.compact = true;
 VIEWS.dapur.compact = true;
 VIEWS.dashboard.hero = () => {

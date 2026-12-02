@@ -180,12 +180,12 @@ assets/hapus.js          hapus data permanen (rencana dampak, validasi, koreksi 
 
 ## Tema
 
-Tema mengikuti design system **Khong Guan QHSE** yang dipakai KG SafeGuard (khongguan.semestateknologiutama.com):
+Tema mengikuti **Soft UI Dashboard Tailwind** (Creative Tim, lisensi MIT), ditulis ulang sebagai CSS biasa sehingga tetap tanpa build step:
 
-- **Warna:** tangga biru merek (`--brand-050` sampai `--brand-900`) dan gradasi hero `#062b63` ke `#1a7bd4`.
-- **Huruf:** Plus Jakarta Sans untuk judul, IBM Plex Sans untuk teks, IBM Plex Mono untuk angka.
-- **Komponen:** bilah sisi bergradasi dengan menu aktif berwarna putih, hero bergradasi di setiap halaman, dan chip status bergaris kiri.
+- **Warna:** aksen fuchsia `#cb0c9f`, gradasi utama ungu `#7928ca` ke pink `#ff0080`, gradasi gelap `#141727` ke `#3a416f`, dan gradasi status (sukses, peringatan, bahaya, info) dari template.
+- **Huruf:** Open Sans untuk semua teks dan angka (`tabular-nums`); huruf mesin ketik hanya untuk struk.
+- **Komponen:** bilah sisi terang dengan ubin ikon (menu aktif = kartu putih + ubin bergradasi), header halaman bergaya breadcrumb, kartu tanpa garis dengan bayangan lembut, tombol kapital kecil, badge status bergradasi, dan halaman masuk dengan panel gambar `assets/img/curved6.jpg` dari template.
 
-Token aslinya disalin apa adanya ke bagian atas `assets/style.css`, lalu dipetakan ke nama token Racik POS. Mode terang, gelap, dan ikut sistem bisa dipilih di bilah sisi.
+Token ada di bagian atas `assets/style.css`. Mode terang, gelap, dan ikut sistem bisa dipilih di bilah sisi.
 
 Semua nama usaha, pemasok, dan transaksi adalah data contoh.

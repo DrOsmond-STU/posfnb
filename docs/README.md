@@ -12,7 +12,7 @@ Purwarupa interaktif sudah tersedia di <https://posfnb.semestateknologiutama.com
 | Tanggal | 24 September 2026 |
 | Status | Draf untuk ditinjau pemilik produk |
 | Pemilik produk | Semesta Teknologi Utama |
-| Tema visual | Design system Khong Guan QHSE (KG SafeGuard) |
+| Tema visual | Soft UI Dashboard Tailwind (Creative Tim, MIT) |
 
 ## Daftar dokumen
 
