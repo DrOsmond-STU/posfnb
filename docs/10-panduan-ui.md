@@ -75,6 +75,7 @@ Gradasi memakai arah Soft UI `bg-gradient-to-tl` (310°). Warna sinyal hanya unt
 | Kartu menu kasir | Area ikon 80 px bergradasi per kategori, nama, harga fuchsia, "Bisa dibuat ±N porsi" | Kasir |
 | Tiket dapur | Lokasi, no. order, timer berwarna, daftar qty × item + catatan oranye | Layar dapur |
 | Modal | Sudut 16 px, judul 18 px tebal, footer tombol kanan | Semua form |
+| Alert | Gradasi status (peringatan / info / bahaya), teks putih tebal 13 px, garis tepi terang, sudut 8 px | Peringatan di form, galat API, galat masuk |
 | Toast | Gradasi gelap di tengah bawah, hilang 3,2 detik | Umpan balik aksi |
 | Kontrol terkunci | Opasitas .5, kursor *not-allowed*, tooltip "Perlu izin: …" | RBAC |
 

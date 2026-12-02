@@ -437,9 +437,10 @@ table.tbl { width: 100%; border-collapse: collapse; }
 .rank { width: 30px; height: 30px; border-radius: var(--radius-md); background: var(--grad-dark); color: var(--ink-on-brand); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 12px; flex: none; box-shadow: var(--shadow-soft-2xl); font-variant-numeric: tabular-nums; }
 .li-ic { width: 32px; height: 32px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; background: var(--grad-primary); color: var(--ink-on-brand); flex: none; box-shadow: var(--shadow-soft-2xl); }
 
-.alert { display: flex; gap: var(--space-2); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--signal-medium-bg); color: var(--signal-medium); font-size: 13px; line-height: 19px; }
-.alert.info { background: var(--signal-info-bg); color: var(--signal-info); }
-.alert.bad { background: var(--signal-critical-bg); color: var(--signal-critical); }
+/* alert Soft UI: latar gradasi, teks putih, garis tepi terang */
+.alert { display: flex; gap: var(--space-2); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); border: 1px solid #fde047; background: var(--grad-warning); color: #fff; font-size: 13px; line-height: 19px; font-weight: 600; box-shadow: var(--shadow-soft-xs); }
+.alert.info { background: var(--grad-info); border-color: #93c5fd; }
+.alert.bad { background: var(--grad-danger); border-color: #fca5a5; }
 .alert b { font-weight: 700; }
 
 /* kasir */
@@ -680,7 +681,7 @@ table.tbl { width: 100%; border-collapse: collapse; }
 .check input { width: 18px; height: 18px; accent-color: var(--brand-600); margin: 0; }
 .linkish { border: 0; background: none; padding: 0; cursor: pointer; font-size: 13px; font-weight: 700; color: var(--brand-700); text-decoration: none; }
 .linkish:hover { text-decoration: underline; }
-.login-error { display: flex; align-items: flex-start; gap: var(--space-2); background: var(--signal-critical-bg); color: var(--signal-critical); border-radius: var(--radius-md); padding: var(--space-3); font-size: 13px; line-height: 19px; margin-top: var(--space-2); }
+.login-error { display: flex; align-items: flex-start; gap: var(--space-2); background: var(--grad-danger); color: #fff; border: 1px solid #fca5a5; font-weight: 600; border-radius: var(--radius-md); padding: var(--space-3); font-size: 13px; line-height: 19px; margin-top: var(--space-2); }
 .login-boot { grid-column: 1 / -1; display: grid; place-items: center; min-height: 100vh; color: var(--ink-500); font-size: 14px; }
 .pass-wrap { position: relative; }
 .pass-wrap .input { padding-right: 44px; }
