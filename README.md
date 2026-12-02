@@ -32,6 +32,13 @@ Spesifikasi lengkap untuk membangun versi produksi ada di folder [`docs/`](docs/
    ```
    Perintah ini membuat tabel, peran bawaan, dan akun Pemilik pertama. Aman dijalankan berulang.
 4. Masuk dengan akun Pemilik. Sistem langsung meminta kata sandi baru. Setelah itu tambahkan pengguna lain di menu **Pengguna & Akses**.
+
+   Lupa kata sandi Pemilik (atau akun lain)? Jalankan dari terminal server:
+   ```bash
+   php api/bin/reset-password.php                 # daftar email akun Pemilik
+   php api/bin/reset-password.php email@usaha.id  # kata sandi sementara acak, sesi lama diakhiri
+   ```
+   Kata sandi sementara hanya tampil sekali di layar dan wajib diganti saat masuk.
 5. Isi profil outlet di **Pengaturan**, catat saldo awal di **Kas & Biaya → Saldo awal kas & bank**, tambahkan pemasok, bahan, dan menu, lalu isi stok awal lewat **Persediaan → Stok Opname** dengan pilihan *Saldo awal persediaan*.
 
 `.htaccess` mengarahkan semua `/api/*` ke `api/index.php`. Folder `docs/`, `tools/`, `api/src`, `api/bin`, `api/migrations`, serta berkas `.md`, `.sql`, dan berkas tersembunyi diblokir (403).
